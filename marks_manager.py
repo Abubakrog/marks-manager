@@ -37,7 +37,8 @@ def get_stats():
     marks = load_marks()
 
     if not marks:
-        return None
+        print("No marks")
+        return 
 
     average = round(sum(marks.values()) / len(marks), 2)
     highest = max(marks, key=lambda name : marks[name])    # the name, not the mark
