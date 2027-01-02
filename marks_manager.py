@@ -37,7 +37,7 @@ def get_stats():
     marks = load_marks()
 
     if not marks:
-        print("No marks")
+        print("No marks yet")
         return 
 
     average = round(sum(marks.values()) / len(marks), 2)
